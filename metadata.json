@@ -1,0 +1,6 @@
+{
+  "name": "J And L Heating And Cooling",
+  "description": "J And L Heating And Cooling in Rochester, NY. Heating when you require it, cooling when you desire it. Open 24 hours. Call 585-603-8400.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
